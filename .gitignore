@@ -1,3 +1,10 @@
+<<<<<<< HEAD
 node_modules/
 dist/
 .DS_Store
+=======
+node_modules
+dist
+.env
+*.log
+>>>>>>> bc8c3e16f47b7b6998aadcba0b6affb641259a4a
